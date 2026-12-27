@@ -30,7 +30,9 @@ The installer (`QsoLogger-0.2.6-x64.msi`) is inside the `Installer` folder.
 1. Download the installer.
 2. Run it to get started.
 
-Optionally download from here: https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/QsoLogger-0.2.6-x64.msi
+Optionally download from here: 
+
+https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/QsoLogger-0.2.6-x64.msi
 
 (Right click link and choose "Save link as ...")
 
