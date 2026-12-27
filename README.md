@@ -18,7 +18,10 @@ Installer (QsoLogger-0.2.6-x64.msi) is inside the Installer folder.
 Download and run the installer to get started.
 
 SOURCE CODE
-Source code as promised is contained in the Source folder. Application is totally opensource (MIT-Licence) free to use, download, distribute, edit, remix do with it what you want. Future iterations of this project will be found here : https://github.com/caffeinemonster/QSOLogger/ 
+Source code as promised is contained in the Source folder. Application is totally opensource (MIT-Licence) free to use, download, distribute, edit, remix do with it what you want. Future iterations of this project will be found here : https://github.com/caffeinemonster/QSOLogger/
+
+CODING:
+Coded using claude AI, that isn't to say I haven't had good oversite of the code and final output. I've worked in software development since 1997, i've been reading / editing the code / adding and amending, it's really been an enlightening journey. I used claude only because i'd heard others talk about how good th model is for creating code. Well to say it's pretty good would be an understatement, it's actually been a pleasure reading the code claude is generating and examining how the model produces it's code when prompted for openness and efficiency. Any way enough from me on this ... it's an experiment lets see where it goes. One final note, it's done the work that would have literally taken me months / years of planning, instead executed at blistering speed. Features i'd only dream of implementing taken in its stride.  
 
 BUILD ENV:
 Visual studio 17.5
