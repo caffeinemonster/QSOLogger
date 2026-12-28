@@ -78,6 +78,14 @@ https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/QsoLogger-0.2.6
 
 (Right click link and choose "Save link as ...")
 
+## Test / unstable
+
+For those of you wanting to try out the latest features between stable updates i've added an unstable/test upload where you can try every feature not too fussed about stable uploads and potential bugs with the code.
+
+https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/Testing/QsoLogger-0.2.11-x64.msi
+
+
+
 ## Source Code
 
 Source code, as promised, is contained in the `Source` folder.
