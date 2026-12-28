@@ -1,6 +1,6 @@
-![QSO browser / editor](docs/images/browser.png)
-![QSO Global map](docs/images/worldview.png)
-![QSO Global map zoomed.](docs/images/worldviewzoom.png)
+![QSO browser / editor (v2.11 UNSTABLE)](docs/images/browser.png)
+![QSO browser / editor (v2.11 UNSTABLE)](docs/images/browser.png)
+![QSO browser / editor (v2.11 UNSTABLE)](docs/images/browser.png)
 
 # QSOLogger
 
