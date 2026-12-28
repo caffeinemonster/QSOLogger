@@ -11,6 +11,8 @@ v2.11 Unstable - World view
 v2.11 Unstable - World view zoomed.
 
 [<img src="docs/images/themeworldviewzoomcyberpunkneon.png" alt="Alt text" width="200">](docs/images/themeworldviewzoomcyberpunkneon.png)   
+[<img src="docs/images/themebrowsercyberpunkneon.png" alt="Alt text" width="200">](docs/images/themebrowsercyberpunkneon.png)
+[<img src="docs/images/themeworldviewcyberpunkneon.png" alt="Alt text" width="200">](docs/images/themeworldviewcyberpunkneon.png)
 
 # QSOLogger
 
