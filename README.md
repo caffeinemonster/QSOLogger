@@ -10,6 +10,8 @@ v2.11 Unstable - World view
 
 v2.11 Unstable - World view zoomed.
 
+[![Alt text](docs/images/themeworldviewzoomcyberpunkneon.png)](docs/images/themeworldviewzoomcyberpunkneon.png)
+
 # QSOLogger
 
 A QSO logging application and ADIF radio data display & analysis tool.
