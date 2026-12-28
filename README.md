@@ -15,6 +15,11 @@ v2.11 Unstable - World view zoomed.
 [<img src="docs/images/themeworldviewzoomcyberpunkneon.png" alt="Alt text" width="200">](docs/images/themeworldviewzoomcyberpunkneon.png)   
 [<img src="docs/images/themeworldviewcyberpunkneon.png" alt="Alt text" width="200">](docs/images/themeworldviewcyberpunkneon.png)
 
+[<img src="docs/images/thememainmenufieldcamouflage.png" alt="Alt text" width="200">](docs/images/thememainmenufieldcamouflage.png)
+[<img src="docs/images/themebrowserfieldcamouflage.png" alt="Alt text" width="200">](docs/images/themebrowserfieldcamouflage.png)
+[<img src="docs/images/themeworldviewzoomfieldcamouflage.png" alt="Alt text" width="200">](docs/images/themeworldviewzoomfieldcamouflage.png)   
+[<img src="docs/images/themeworldviewfieldcamouflage.png" alt="Alt text" width="200">](docs/images/themeworldviewfieldcamouflage.png)
+
 
 # QSOLogger
 
