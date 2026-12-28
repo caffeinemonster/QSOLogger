@@ -20,6 +20,8 @@ v2.11 Unstable - World view zoomed.
 
 ![QSOLogger displaying real qrz adif data. (v2.14 UNSTABLE)](docs/images/qrz.png)
 
+Real world qrz adif file display.
+
 # QSOLogger
 
 A QSO logging application and ADIF radio data display & analysis tool.
