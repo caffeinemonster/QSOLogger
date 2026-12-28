@@ -103,6 +103,7 @@ https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/QsoLogger-0.2.6
 For those of you wanting to try out the latest features between stable updates i've added an unstable/test upload where you can try every feature not too fussed about stable uploads and potential bugs with the code.
 
 (LATEST) https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/Testing/QsoLogger-0.2.14-x64.msi
+
 (0.2.11) https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/Testing/QsoLogger-0.2.11-x64.msi
 
 
