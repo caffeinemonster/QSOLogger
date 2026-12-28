@@ -16,12 +16,54 @@ The build ethos for this project has been:
 Plenty of features are planned for future releases, but it currently feels stable
 enough for testing.
 
-## Features
+## Features Overview
 
 - **QSOBrowser** — a place to edit contacts and log QSO calls
 - **Contact editor** — allows editing of contact data
 - **World view** — an interactive, statistical mapped display of your data and
   contacts plotted on a 3D globe
+
+## Full System features
+
+# QsoLogger: what your log tells you
+
+Features in version 0.2.6 that give feedback from your own contacts. Dedicated statistical reports are not built yet.
+
+## Log browser
+
+- **Log size:** the total number of contacts in your log.
+- **Search and filter results:** how many contacts match, for example *Showing 12 of 300 QSOs*. Filter by search words, band, mode and time period (last hour to last 12 months).
+- **Sorting:** order the log by columns such as callsign, time, band, frequency, mode or country.
+- **Country flags:** shows the country worked beside each contact, where the name is recognised.
+- **Import summary:** after an ADIF import, the number of contacts added, skipped as duplicates and unreadable.
+
+## Signal reports
+
+- **RST meter:** readability and signal strength (plus tone on CW), coloured red, amber or green as you log.
+- **Contact dots:** each dot on the globe shows the report you sent (left half) and received (right half). Red is readability 1–2 or strength 1–3, amber is readability 3 or strength 4–6, green is better than both, and grey means no RST report.
+- **Signal paths:** lines from your station fade from the sent strength to the received strength, from red (S1) through amber (S5) to green (S9).
+
+## World view
+
+- **Where you have been heard:** plots contacts that have a grid square.
+- **Contact selection:** show the latest 10 to 200 contacts, those from a recent period (last hour to 12 months), or all of them.
+- **Distance:** kilometres from your grid square to each contact, shown as a label or on the contact card.
+- **Furthest contact:** the callsign and distance of the furthest contact currently shown (**Rings** on).
+- **Radar sweep:** range rings scaled to your furthest shown contact, with each contact pinged at its bearing from you.
+- **Contact card:** date and time (UTC), band, frequency, mode, both signal reports, name, location, grid square, distance and comment.
+- **Country card:** your number of contacts with grid squares in that country, the bands used and the date of the latest one. Zoom in and hover over the country name.
+- **Bands and power:** data stream colour shows the band, with a legend. Pulse size shows your transmit power outbound and theirs inbound, when recorded. Up to 40 shown contacts are animated.
+
+## Getting your data out
+
+- **ADIF export:** the whole log, for other logging programs.
+- **CSV export:** the whole log, for your own analysis in a spreadsheet.
+
+## Notes
+
+- Distances and map positions come from grid squares, so they are approximate. ADIF latitude and longitude are not used.
+- Distances, paths, rings and radar need your own grid square in **Settings**.
+- Animations are decorative. They do not show live transmissions, propagation or reception.
 
 ## Installation
 
