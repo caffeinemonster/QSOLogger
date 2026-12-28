@@ -1,6 +1,6 @@
 ![QSO browser / editor (v2.11 UNSTABLE)](docs/images/browser.png)
-![QSO browser / editor (v2.11 UNSTABLE)](docs/images/browser.png)
-![QSO browser / editor (v2.11 UNSTABLE)](docs/images/browser.png)
+![QSO browser / editor (v2.11 UNSTABLE)](docs/images/worldview.png)
+![QSO browser / editor (v2.11 UNSTABLE)](docs/images/worldviewzoom.png)
 
 # QSOLogger
 
