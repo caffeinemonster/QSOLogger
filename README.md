@@ -10,20 +10,12 @@ v2.11 Unstable - World view
 
 v2.11 Unstable - World view zoomed.
 
-[<img src="docs/images/thememainmenucyberpunkneon.png" alt="Alt text" width="200">](docs/images/thememainmenucyberpunkneon.png)
-[<img src="docs/images/themebrowsercyberpunkneon.png" alt="Alt text" width="200">](docs/images/themebrowsercyberpunkneon.png)
-[<img src="docs/images/themeworldviewzoomcyberpunkneon.png" alt="Alt text" width="200">](docs/images/themeworldviewzoomcyberpunkneon.png)   
-[<img src="docs/images/themeworldviewcyberpunkneon.png" alt="Alt text" width="200">](docs/images/themeworldviewcyberpunkneon.png)
-
-[<img src="docs/images/thememainmenufieldcamouflage.png" alt="Alt text" width="200">](docs/images/thememainmenufieldcamouflage.png)
-[<img src="docs/images/themebrowserfieldcamouflage.png" alt="Alt text" width="200">](docs/images/themebrowserfieldcamouflage.png)
-[<img src="docs/images/themeworldviewzoomfieldcamouflage.png" alt="Alt text" width="200">](docs/images/themeworldviewzoomfieldcamouflage.png)   
-[<img src="docs/images/themeworldviewfieldcamouflage.png" alt="Alt text" width="200">](docs/images/themeworldviewfieldcamouflage.png)
-
-[<img src="docs/images/thememainmenutechnicalcolours.png" alt="Alt text" width="200">](docs/images/thememainmenutechnicalcolours.png)
-[<img src="docs/images/themebrowsertechnicalcolours.png" alt="Alt text" width="200">](docs/images/themebrowsertechnicalcolours.png)
-[<img src="docs/images/themeworldviewzoomtechnicalcolours.png" alt="Alt text" width="200">](docs/images/themeworldviewzoomtechnicalcolours.png)   
-[<img src="docs/images/themeworldviewtechnicalcolours.png" alt="Alt text" width="200">](docs/images/themeworldviewtechnicalcolours.png)
+| Cyberpunk Neon | Field Camouflage | Technical Colours |
+|:---:|:---:|:---:|
+| [![Main Menu](docs/images/thememainmenucyberpunkneon.png)](docs/images/thememainmenucyberpunkneon.png) | [![Main Menu](docs/images/thememainmenufieldcamouflage.png)](docs/images/thememainmenufieldcamouflage.png) | [![Main Menu](docs/images/thememainmenutechnicalcolours.png)](docs/images/thememainmenutechnicalcolours.png) |
+| [![Browser](docs/images/themebrowsercyberpunkneon.png)](docs/images/themebrowsercyberpunkneon.png) | [![Browser](docs/images/themebrowserfieldcamouflage.png)](docs/images/themebrowserfieldcamouflage.png) | [![Browser](docs/images/themebrowsertechnicalcolours.png)](docs/images/themebrowsertechnicalcolours.png) |
+| [![World View Zoom](docs/images/themeworldviewzoomcyberpunkneon.png)](docs/images/themeworldviewzoomcyberpunkneon.png) | [![World View Zoom](docs/images/themeworldviewzoomfieldcamouflage.png)](docs/images/themeworldviewzoomfieldcamouflage.png) | [![World View Zoom](docs/images/themeworldviewzoomtechnicalcolours.png)](docs/images/themeworldviewzoomtechnicalcolours.png) |
+| [![World View](docs/images/themeworldviewcyberpunkneon.png)](docs/images/themeworldviewcyberpunkneon.png) | [![World View](docs/images/themeworldviewfieldcamouflage.png)](docs/images/themeworldviewfieldcamouflage.png) | [![World View](docs/images/themeworldviewtechnicalcolours.png)](docs/images/themeworldviewtechnicalcolours.png) |
 
 
 # QSOLogger
