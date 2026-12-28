@@ -56,8 +56,8 @@ Features in version 0.2.6 that give feedback from your own contacts. Dedicated s
 
 ## Getting your data out
 
-- **ADIF export:** the whole log, for other logging programs.
-- **CSV export:** the whole log, for your own analysis in a spreadsheet.
+- **ADIF import / export:** the whole log, for other logging programs.
+- **CSV import / export:** the whole log, for your own analysis in a spreadsheet.
 
 ## Notes
 
