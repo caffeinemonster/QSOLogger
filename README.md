@@ -18,6 +18,8 @@ v2.11 Unstable - World view zoomed.
 | [![World View](docs/images/themeworldviewcyberpunkneon.png)](docs/images/themeworldviewcyberpunkneon.png) | [![World View](docs/images/themeworldviewfieldcamouflage.png)](docs/images/themeworldviewfieldcamouflage.png) | [![World View](docs/images/themeworldviewtechnicalcolours.png)](docs/images/themeworldviewtechnicalcolours.png) |
 
 
+![QSOLogger displaying real qrz adif data. (v2.14 UNSTABLE)](docs/images/qrz.png)
+
 # QSOLogger
 
 A QSO logging application and ADIF radio data display & analysis tool.
