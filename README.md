@@ -20,6 +20,11 @@ v2.11 Unstable - World view zoomed.
 [<img src="docs/images/themeworldviewzoomfieldcamouflage.png" alt="Alt text" width="200">](docs/images/themeworldviewzoomfieldcamouflage.png)   
 [<img src="docs/images/themeworldviewfieldcamouflage.png" alt="Alt text" width="200">](docs/images/themeworldviewfieldcamouflage.png)
 
+[<img src="docs/images/thememainmenutechnicalcolours.png" alt="Alt text" width="200">](docs/images/thememainmenutechnicalcolours.png)
+[<img src="docs/images/themebrowsertechnicalcolours.png" alt="Alt text" width="200">](docs/images/themebrowsertechnicalcolours.png)
+[<img src="docs/images/themeworldviewzoomtechnicalcolours.png" alt="Alt text" width="200">](docs/images/themeworldviewzoomtechnicalcolours.png)   
+[<img src="docs/images/themeworldviewtechnicalcolours.png" alt="Alt text" width="200">](docs/images/themeworldviewtechnicalcolours.png)
+
 
 # QSOLogger
 
