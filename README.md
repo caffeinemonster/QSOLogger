@@ -48,7 +48,7 @@ That's it — your log is stored at `Documents\QsoLogger\log.db` (a single SQLit
 
 Want to try features between stable releases? Grab the latest test build:
 
-[QsoLogger-0.2.22-x64.msi (test)](https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/Testing/QsoLogger-0.2.22-x64.msi)
+[QsoLogger-0.2.24-x64.msi (test)](https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/Testing/QsoLogger-0.2.24-x64.msi)
 
 Main differences between 0.2.17 and 0.2.22:
 
