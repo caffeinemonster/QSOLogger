@@ -51,8 +51,6 @@ That's it — your log is stored at `Documents\QsoLogger\log.db` (a single SQLit
 
 Want to try features between stable releases? Grab the latest test build:
 
-
-
 [QsoLogger-0.2.24-x64.msi (test)](Installer/Test/TEST-QsoLogger-0.2.24-x64.msi)
 
 To install the test version click the above link and download the file using the download icon in the toolbar.
