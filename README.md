@@ -75,6 +75,14 @@ All installers (current and old): [Installer folder](https://github.com/caffeine
 
 ---
 
+## Who would use this?
+
+QSOLogger is completely free to use under the MIT License, meaning you can use it however you wish without any cost, restrictions, or subscriptions. There is nothing to buy, nothing to subscribe to, and no hidden fees. The software is open-source, so you can inspect the code, modify it, and share it freely. This makes it an accessible tool for any amateur radio operator, regardless of budget.
+
+You would use QSOLogger if you want a simple, offline-first QSO logger that focuses on visualisation rather than complex features. It is ideal for casual operators who want to log contacts and see them plotted on an interactive 3D globe with colour-coded signal reports, signal paths, and distance labels. Unlike heavy-weight loggers like N1MM or Log4OM, QSOLogger requires no setup, no rig control, and no internet connection. It is best used as a lightweight companion tool for post-QSO analysis and visualisation, not as a primary contest or rig control logger.
+
+---
+
 ## Changelog
 
 > **0.1.0 → 0.2.17:** From a bare-bones contact logger with a world view and
