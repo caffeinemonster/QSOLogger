@@ -112,6 +112,8 @@ For those of you wanting to try out the latest features between stable updates i
 
 Source code for old & current versions can be found here [https://github.com/caffeinemonster/QSOLogger/tree/main/Source]
 
+Current and old installers can be found here [https://github.com/caffeinemonster/QSOLogger/tree/main/Installer]
+
 ## Source Code
 
 Source code, as promised, is contained in the `Source` folder.
