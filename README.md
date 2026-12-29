@@ -96,7 +96,7 @@ Latest stable version QsoLogger-0.2.17-x64.msi
 The installer (`QsoLogger-0.2.17-x64.msi`) is inside the `Installer` folder.
 
 1. Download the installer.
-2. Run it to get started.
+2. Run it to get started / upgrade your previous install.
 
 Optionally download from here: 
 
