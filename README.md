@@ -91,14 +91,16 @@ Features in version 0.2.6 that give feedback from your own contacts. Dedicated s
 
 ## Installation
 
-The installer (`QsoLogger-0.2.6-x64.msi`) is inside the `Installer` folder.
+Latest stable version QsoLogger-0.2.17-x64.msi
+
+The installer (`QsoLogger-0.2.17-x64.msi`) is inside the `Installer` folder.
 
 1. Download the installer.
 2. Run it to get started.
 
 Optionally download from here: 
 
-https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/QsoLogger-0.2.6-x64.msi
+[https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/QsoLogger-0.2.17-x64.msi]
 
 (Right click link and choose "Save link as ...")
 
@@ -106,10 +108,9 @@ https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/QsoLogger-0.2.6
 
 For those of you wanting to try out the latest features between stable updates i've added an unstable/test upload where you can try every feature not too fussed about stable uploads and potential bugs with the code.
 
-(LATEST) https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/Testing/QsoLogger-0.2.14-x64.msi
+(LATEST) [https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/QsoLogger-0.2.17-x64.msi]
 
-(0.2.11) https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/Testing/QsoLogger-0.2.11-x64.msi
-
+Source code for old & current versions can be found here [https://github.com/caffeinemonster/QSOLogger/tree/main/Source]
 
 ## Source Code
 
