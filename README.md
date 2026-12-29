@@ -49,45 +49,52 @@ enough for testing.
 
 ## Full System features
 
-# QsoLogger: what your log tells you
+# QSO Logger — New Features (0.2.6 → 0.2.17)
 
-Features in version 0.2.6 that give feedback from your own contacts. Dedicated statistical reports are not built yet.
+> **0.2.6 → 0.2.17:** Full-screen world view, per-station lat/lon,
+> five new themes, satellite range alerts, and per-theme colour schemes.
 
-## Log browser
+<!-- 0.2.17 — Major: Satellite range alerts -->
+## 0.2.17
+- **Satellite range alerts** — sound and pop-up when a satellite comes into range.
 
-- **Log size:** the total number of contacts in your log.
-- **Search and filter results:** how many contacts match, for example *Showing 12 of 300 QSOs*. Filter by search words, band, mode and time period (last hour to last 12 months).
-- **Sorting:** order the log by columns such as callsign, time, band, frequency, mode or country.
-- **Country flags:** shows the country worked beside each contact, where the name is recognised.
-- **Import summary:** after an ADIF import, the number of contacts added, skipped as duplicates and unreadable.
+<!-- 0.2.14 — Major: High-contrast themes -->
+## 0.2.14
+- **High contrast dark and light themes.**
 
-## Signal reports
+<!-- 0.2.13 — Major: Cyberpunk neon theme -->
+## 0.2.13
+- **Cyberpunk neon theme** with matching icons and world view colours.
 
-- **RST meter:** readability and signal strength (plus tone on CW), coloured red, amber or green as you log.
-- **Contact dots:** each dot on the globe shows the report you sent (left half) and received (right half). Red is readability 1–2 or strength 1–3, amber is readability 3 or strength 4–6, green is better than both, and grey means no RST report.
-- **Signal paths:** lines from your station fade from the sent strength to the received strength, from red (S1) through amber (S5) to green (S9).
+<!-- 0.2.12 — Major: RST meter styles + Field theme -->
+## 0.2.12
+- **Per-RST-meter style selection.**
+- **Field camouflage theme.**
 
-## World view
+<!-- 0.2.11 — Major: Technical colours rework -->
+## 0.2.11
+- **Technical colours reworked:** needle S-meter, radar bearing scale, equipment colours.
+- **Optional toolbar in full screen.**
 
-- **Where you have been heard:** plots contacts that have a grid square.
-- **Contact selection:** show the latest 10 to 200 contacts, those from a recent period (last hour to 12 months), or all of them.
-- **Distance:** kilometres from your grid square to each contact, shown as a label or on the contact card.
-- **Furthest contact:** the callsign and distance of the furthest contact currently shown (**Rings** on).
-- **Radar sweep:** range rings scaled to your furthest shown contact, with each contact pinged at its bearing from you.
-- **Contact card:** date and time (UTC), band, frequency, mode, both signal reports, name, location, grid square, distance and comment.
-- **Country card:** your number of contacts with grid squares in that country, the bands used and the date of the latest one. Zoom in and hover over the country name.
-- **Bands and power:** data stream colour shows the band, with a legend. Pulse size shows your transmit power outbound and theirs inbound, when recorded. Up to 40 shown contacts are animated.
+<!-- 0.2.10 — Major: Per-theme world view colours -->
+## 0.2.10
+- **Each theme has its own world view colours.**
 
-## Getting your data out
+<!-- 0.2.9 — Major: Technical colours theme -->
+## 0.2.9
+- **Technical colours theme** with dial icons and a scaled signal meter.
 
-- **ADIF import / export:** the whole log, for other logging programs.
-- **CSV import / export:** the whole log, for your own analysis in a spreadsheet.
+<!-- 0.2.8 — Major: Full-screen world view -->
+## 0.2.8
+- **Full-screen World view:** Alt + Enter to enter, Esc to leave.
 
-## Notes
+<!-- 0.2.7 — Major: Latitude/longitude -->
+## 0.2.7
+- **Latitude and longitude** for your station and contacts, used ahead of grid squares.
 
-- Distances and map positions come from grid squares, so they are approximate. ADIF latitude and longitude are not used.
-- Distances, paths, rings and radar need your own grid square in **Settings**.
-- Animations are decorative. They do not show live transmissions, propagation or reception.
+<!-- 0.2.6 — Major: Installer build -->
+## 0.2.6
+- **MSI and setup.exe installer builds.**
 
 ## Installation
 
