@@ -48,13 +48,19 @@ That's it — your log is stored at `Documents\QsoLogger\log.db` (a single SQLit
 
 Want to try features between stable releases? Grab the latest test build:
 
-[QsoLogger-0.2.22-x64.msi (test)](https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/Testing/QsoLogger-0.2.22-x64.msi)
+[QsoLogger-0.2.24-x64.msi (test)](https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/Testing/QsoLogger-0.2.24-x64.msi)
 
 Main differences between 0.2.17 and 0.2.22:
 
-Better satellite awareness, clearer identity/branding (logo + version), improved screenshot workflow, visual consistency of window icons, and quicker access to logging a new contact.
+QSO Logger has been updated with a consistent interface across all windows: window icons now match the main menu buttons, an About screen displays the logo and version number, and the version is shown on every window. The logo also appears beside your callsign.
 
-> ⚠️ Test builds may contain bugs. Not recommended for your primary log.
+Screenshot functionality has been added to the World view, with three output options: save directly to the QsoLogger folder, choose a file location, or copy to the clipboard.
+
+A one-click Add contact button is now available in both the browser and World view.
+
+The World view toolbar has been redesigned with symbol buttons instead of text labels, reducing visual clutter while keeping all functions accessible.
+
+> Test builds may contain bugs. Not recommended for your primary log.
 
 All installers (current and old): [Installer folder](https://github.com/caffeinemonster/QSOLogger/tree/main/Installer)
 
