@@ -51,16 +51,33 @@ enough for testing.
 
 # QSO Logger — New Features (0.2.6 → 0.2.17)
 
-> **0.2.6 → 0.2.17:** Full-screen world view, per-station lat/lon,
-> five new themes, satellite range alerts, and per-theme colour schemes.
+# QSO Logger — Changelog
+
+> **0.1.0 → 0.2.17:** From a bare-bones contact logger with a world view and
+> ADIF import, to a full instrument: five themes, full-screen globe, lat/lon
+> positioning, satellite range alerts, per-station RST meters, and an MSI
+> installer.
+
+---
+
+## 0.2.x
 
 <!-- 0.2.17 — Major: Satellite range alerts -->
 ## 0.2.17
 - **Satellite range alerts** — sound and pop-up when a satellite comes into range.
 
+<!-- 0.2.16 — Fix: Band key overlap -->
+## 0.2.16
+- Fixed band key overlapping other readouts at large font sizes.
+
+<!-- 0.2.15 — Fix: Button clarity -->
+## 0.2.15
+- Clearer world view buttons, menus and hover states in every theme.
+
 <!-- 0.2.14 — Major: High-contrast themes -->
 ## 0.2.14
 - **High contrast dark and light themes.**
+- Signal colours darkened on light backgrounds.
 
 <!-- 0.2.13 — Major: Cyberpunk neon theme -->
 ## 0.2.13
@@ -74,11 +91,12 @@ enough for testing.
 <!-- 0.2.11 — Major: Technical colours rework -->
 ## 0.2.11
 - **Technical colours reworked:** needle S-meter, radar bearing scale, equipment colours.
-- **Optional toolbar in full screen.**
+- Toolbar tips at the bottom; optional toolbar in full screen.
 
 <!-- 0.2.10 — Major: Per-theme world view colours -->
 ## 0.2.10
 - **Each theme has its own world view colours.**
+- Toolbar tips now appear on the globe, clear of the buttons.
 
 <!-- 0.2.9 — Major: Technical colours theme -->
 ## 0.2.9
@@ -96,6 +114,136 @@ enough for testing.
 ## 0.2.6
 - **MSI and setup.exe installer builds.**
 
+<!-- 0.2.5 — Feature: Distance labels -->
+## 0.2.5
+- Contact labels can show **distance**.
+
+<!-- 0.2.4 — Feature: Lat/lon layer -->
+## 0.2.4
+- **Latitude and longitude layer** that gains detail as you zoom.
+
+<!-- 0.2.3 — Feature: Radar sweep + ring scaling -->
+## 0.2.3
+- **Radar sweep** that pings each contact.
+- Rings now reach your furthest contact.
+
+<!-- 0.2.2 — Feature: SatNOGS frequency download -->
+## 0.2.2
+- **Download satellite frequencies from SatNOGS DB**; choose which to show.
+
+<!-- 0.2.1 — Major: Backup + satellite selection -->
+## 0.2.1
+- **Restore from backup** plus automatic daily backups.
+- Choose your satellites; hover a country name for its card.
+- Fixed folder for custom icons, with a sample set.
+
+<!-- 0.2.0 — Major: Lookup manager + data streams -->
+## 0.2.0
+- **Lookup manager** in Settings, with new rig and antenna lists.
+- **Two-way data streams** coloured by band, sized by power.
+- Installer build for testers.
+
+---
+
+## 0.1.x
+
+<!-- 0.1.19 — Fix: Icon persistence -->
+## 0.1.19
+- Chosen icon sets persist across theme changes.
+- Contact cards on the start screen are now opt-in.
+
+<!-- 0.1.18 — Major: Redesigned contact cards -->
+## 0.1.18
+- **Redesigned contact cards** with an Edit button (switchable).
+- Browser keeps the last saved contact selected.
+
+<!-- 0.1.17 — Major: Pop-up contact cards -->
+## 0.1.17
+- **Pop-up contact cards** in the world view.
+- Fixed a crash when applying a theme.
+
+<!-- 0.1.16 — Fix: Settings layout -->
+## 0.1.16
+- Grouped appearance settings, instant Apply, tidier start screen header.
+
+<!-- 0.1.15 — Major: Decorator theming -->
+## 0.1.15
+- **One decorator themes every window, tab, picker, message and tooltip.**
+- Logo on start screen, neater menu buttons, smoother icons.
+
+<!-- 0.1.14 — Major: Per-theme menu icons -->
+## 0.1.14
+- **Menu icons for every theme**, or bring your own.
+- Tidier, sectioned contact form.
+
+<!-- 0.1.13 — Major: Country borders + time zones -->
+## 0.1.13
+- **Country borders, names and time zones** when you zoom the globe.
+- Log in local time or UTC, with your time zone in Settings.
+
+<!-- 0.1.12 — Major: Aurora + transmit rings -->
+## 0.1.12
+- **Redrawn aurora** at both poles.
+- Optional transmit rings and data streams from your station.
+
+<!-- 0.1.11 — Major: Search and filter -->
+## 0.1.11
+- **Search and filter** the log by text, band, mode and period.
+
+<!-- 0.1.10 — Major: Signal path colouring + display options -->
+## 0.1.10
+- **Signal paths fade red → green** by strength, switchable.
+- Show contacts by number, by age, or all — from Settings or the world view.
+
+<!-- 0.1.9 — Major: Data tab + backup/export -->
+## 0.1.9
+- **Data tab** with backup, ADIF and CSV export, and two kinds of reset.
+- Choose how many recent contacts appear on the globe.
+- Signal path ends show how each station was heard.
+
+<!-- 0.1.8 — Major: Tabbed contact form + ADIF fields -->
+## 0.1.8
+- **Contact form split into tabs**, with many more ADIF fields.
+- Signal paths blend between the two strength reports.
+- Headings and title bars follow your theme.
+
+<!-- 0.1.7 — Major: Click-to-set RST meters -->
+## 0.1.7
+- **Click-to-set signal meters** for RST.
+- Globe nodes coloured by reports sent and received.
+
+<!-- 0.1.6 — Fix: Compile error -->
+## 0.1.6
+- Fixed a start-up compile error on the main menu.
+
+<!-- 0.1.5 — Feature: Customisation -->
+## 0.1.5
+- Your callsign on the main menu, plus a choice of **fonts and sizes**.
+
+<!-- 0.1.4 — Feature: Globe zoom + labels -->
+## 0.1.4
+- **Globe zoom**, contact labels, and a much fuller town list.
+
+<!-- 0.1.3 — Feature: Grid squares + display options -->
+## 0.1.3
+- **Town lists that fill in grid squares.**
+- World view display options.
+
+<!-- 0.1.2 — Feature: Country list + station identity -->
+## 0.1.2
+- **Country list with flags**, and your own name, town and country.
+
+<!-- 0.1.1 — Fix: Layout -->
+## 0.1.1
+- Scrolling description, tabbed settings, menu bar in the browser.
+
+<!-- 0.1.0 — Major: Foundation -->
+## 0.1.0
+- **World view** with sun, moon, space weather and ham satellites.
+- **Contact records**, ADIF import/export, storage and browser.
+- Colour themes, editing and keyboard shortcuts.
+- Main menu, settings and lookup lists.
+- Tooltips, elevation shading and lower CPU use.   
 ## Installation
 
 Latest stable version QsoLogger-0.2.17-x64.msi
