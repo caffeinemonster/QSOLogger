@@ -18,7 +18,7 @@ STABLE 0.2.17 - World view zoomed.
 | [![World View](docs/images/themeworldviewcyberpunkneon.png)](docs/images/themeworldviewcyberpunkneon.png) | [![World View](docs/images/themeworldviewfieldcamouflage.png)](docs/images/themeworldviewfieldcamouflage.png) | [![World View](docs/images/themeworldviewtechnicalcolours.png)](docs/images/themeworldviewtechnicalcolours.png) |
 
 
-![QSOLogger displaying real qrz adif data. (v2.14 UNSTABLE)](docs/images/qrz.png)
+![QSOLogger displaying real qrz adif data](docs/images/qrz.png)
 
 Real world qrz adif file display.
 
