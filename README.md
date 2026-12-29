@@ -41,9 +41,9 @@ enough for testing.
 
 **Latest stable: `QsoLogger-0.2.17-x64.msi`**
 
-1. Download the installer: [QsoLogger-0.2.17-x64.msi](https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/QsoLogger-0.2.17-x64.msi)
-   *(right-click → "Save link as…")*
-2. Run the `.msi` to install or upgrade.
+1. Click this link [QsoLogger-0.2.17-x64.msi](https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/QsoLogger-0.2.17-x64.msi)
+2. Click the download icon at the top of the page and save the file.
+3. Run the .msi file to install or upgrade.
 
 That's it — your log is stored at `Documents\QsoLogger\log.db` (a single SQLite file you can back up or open with other tools).
 
