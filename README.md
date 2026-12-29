@@ -1,14 +1,14 @@
 ![QSO browser / editor STABLE 0.2.17](docs/images/browser.png)
 
-v2.11 Unstable - QSO Browser / Editor
+STABLE 0.2.17 - QSO Browser / Editor
 
 ![QSO browser / editor STABLE 0.2.17](docs/images/worldview.png)
 
-v2.11 Unstable - World view
+STABLE 0.2.17 - World view
 
 ![QSO browser / editor STABLE 0.2.17](docs/images/worldviewzoom.png)
 
-v2.11 Unstable - World view zoomed.
+STABLE 0.2.17 - World view zoomed.
 
 | Cyberpunk Neon | Field Camouflage | Technical Colours |
 |:---:|:---:|:---:|
