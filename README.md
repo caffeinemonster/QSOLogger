@@ -50,6 +50,10 @@ Want to try features between stable releases? Grab the latest test build:
 
 [QsoLogger-0.2.22-x64.msi (test)](https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/Testing/QsoLogger-0.2.22-x64.msi)
 
+Main differences between 0.2.17 and 0.2.22:
+
+Better satellite awareness, clearer identity/branding (logo + version), improved screenshot workflow, visual consistency of window icons, and quicker access to logging a new contact.
+
 > ⚠️ Test builds may contain bugs. Not recommended for your primary log.
 
 All installers (current and old): [Installer folder](https://github.com/caffeinemonster/QSOLogger/tree/main/Installer)
