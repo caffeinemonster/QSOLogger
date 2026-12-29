@@ -20,7 +20,7 @@ enough for testing.
 
 ## Screenshots
 
-![QSOLogger main menu](docs/images/browser.png)
+![QSOLogger main menu](docs/images/mainmenu.png)
 *QSOLogger main menu*
 
 ![QSO browser / editor STABLE 0.2.17](docs/images/browser.png)
