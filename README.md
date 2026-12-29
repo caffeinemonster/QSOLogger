@@ -53,7 +53,7 @@ Want to try features between stable releases? Grab the latest test build:
 
 [QsoLogger-0.2.24-x64.msi (test)](https://github.com/caffeinemonster/QSOLogger/blob/main/Installer/Testing/QsoLogger-0.2.24-x64.msi)
 
-Main differences between 0.2.17 and 0.2.22:
+Main differences between 0.2.17 and 0.2.24:
 
 QSO Logger has been updated with a consistent interface across all windows: window icons now match the main menu buttons, an About screen displays the logo and version number, and the version is shown on every window. The logo also appears beside your callsign.
 
