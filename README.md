@@ -1,12 +1,12 @@
-![QSO browser / editor (v2.11 UNSTABLE)](docs/images/browser.png)
+![QSO browser / editor STABLE 0.2.17](docs/images/browser.png)
 
 v2.11 Unstable - QSO Browser / Editor
 
-![QSO browser / editor (v2.11 UNSTABLE)](docs/images/worldview.png)
+![QSO browser / editor STABLE 0.2.17](docs/images/worldview.png)
 
 v2.11 Unstable - World view
 
-![QSO browser / editor (v2.11 UNSTABLE)](docs/images/worldviewzoom.png)
+![QSO browser / editor STABLE 0.2.17](docs/images/worldviewzoom.png)
 
 v2.11 Unstable - World view zoomed.
 
