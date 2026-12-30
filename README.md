@@ -55,15 +55,30 @@ Want to try features between stable releases? Grab the latest test build:
 
 To install the test version, click the above link, download the file using the download icon in the toolbar (Download raw file) save the file somewhere and run the .msi file to install or upgrade.
 
-Main differences between 0.2.17 and 0.2.24:
+Main differences between 0.2.17 and 0.2.25:
 
-QSO Logger has been updated with a consistent interface across all windows: window icons now match the main menu buttons, an About screen displays the logo and version number, and the version is shown on every window. The logo also appears beside your callsign.
+No changes to the logging engine or data model — every recent change is
+presentational, affecting how records are rendered rather than how they're
+stored. The significant addition is **automatic viewport scaling to 20× on local
+VHF and UHF contacts**. The world view previously held a fixed planetary scale,
+so contacts within a few hundred kilometres collapsed into a single point at your
+own QTH. The view now computes an appropriate zoom level per contact, which
+resolves individual stations during VHF contests and satellite passes where many
+are worked inside a short geographic radius. Alongside this, an **Add contact
+action is now exposed in both the browser and the world view**, eliminating the
+context switch back to the main menu during a QSO.
 
-Screenshot functionality has been added to the World view, with three output options: save directly to the QsoLogger folder, choose a file location, or copy to the clipboard.
-
-A one-click Add contact button is now available in both the browser and World view.
-
-The World view toolbar has been redesigned with symbol buttons instead of text labels, reducing visual clutter while keeping all functions accessible.
+The world view toolbar has been rebuilt around **icon buttons in place of text
+labels**, reclaiming horizontal space for the globe while preserving
+discoverability through hover states. Screenshot handling now offers three
+output targets: the QsoLogger directory, a user-selected file path, or the system
+clipboard, with a dedicated capture control in the world view and the station
+logo positioned alongside your callsign. Satellite alerts have had their heading
+structure standardised, and an optional **randomised theme on startup** is
+available. The remaining work is consistency: a dedicated About screen exposing
+logo and version, the version number surfaced on every window, and window icons
+aligned to their main menu button counterparts — the last of which makes version
+context immediately available when reporting an issue.
 
 > Test builds may contain bugs. Not recommended for your primary log.
 
