@@ -51,34 +51,17 @@ That's it — your log is stored at `Documents\QsoLogger\log.db` (a single SQLit
 
 Want to try features between stable releases? Grab the latest test build:
 
-[QsoLogger-0.2.25-x64.msi (Test build)](Installer/Test/QsoLogger-0.2.25-x64.msi)
+[QsoLogger-0.2.28-x64.msi (Test build)](Installer/Test/QsoLogger-0.2.28-x64.msi)
 
 To install the test version, click the above link, download the file using the download icon in the toolbar (Download raw file) save the file somewhere and run the .msi file to install or upgrade.
 
-Main differences between 0.2.17 and 0.2.25:
+Main differences between 0.2.17 and 0.2.28:
 
-No changes to the logging engine or data model — every recent change is
-presentational, affecting how records are rendered rather than how they're
-stored. The significant addition is **automatic viewport scaling to 20× on local
-VHF and UHF contacts**. The world view previously held a fixed planetary scale,
-so contacts within a few hundred kilometres collapsed into a single point at your
-own QTH. The view now computes an appropriate zoom level per contact, which
-resolves individual stations during VHF contests and satellite passes where many
-are worked inside a short geographic radius. Alongside this, an **Add contact
-action is now exposed in both the browser and the world view**, eliminating the
-context switch back to the main menu during a QSO.
+Since 0.2.17, QSO Logger has grown from telling you a satellite is in range to telling you what to do about it. Telemetry arrived first: a live satellite card with sky plot, pass times and Doppler, on the World view or on the desktop. Hovering an in-range satellite brings that card back, and pinning it holds it for the length of the pass. 0.2.28 then drew the whole thing with one line — contacts, satellites, countries and alerts now share a single card design, with compass plots and contact statistics.
 
-The world view toolbar has been rebuilt around **icon buttons in place of text
-labels**, reclaiming horizontal space for the globe while preserving
-discoverability through hover states. Screenshot handling now offers three
-output targets: the QsoLogger directory, a user-selected file path, or the system
-clipboard, with a dedicated capture control in the world view and the station
-logo positioned alongside your callsign. Satellite alerts have had their heading
-structure standardised, and an optional **randomised theme on startup** is
-available. The remaining work is consistency: a dedicated About screen exposing
-logo and version, the version number surfaced on every window, and window icons
-aligned to their main menu button counterparts — the last of which makes version
-context immediately available when reporting an issue.
+Around that, the view got closer to the ground. The World view zooms to 20x for local VHF and UHF work, a one-click Add contact button appeared on both the browser and the World view, and the toolbar traded words for symbols. Screenshots now go to the QsoLogger folder, a file you choose, or straight to the clipboard, and the logo sits beside your callsign.
+
+Underneath it all, QSO Logger is a plain SQLite file you can back up, export to ADIF or CSV, or open with any other tool. The globe carries sun, moon, space weather, country borders and time zones, with signal paths coloured by the reports exchanged at each end. A single decorator themes every window, tab and tooltip, and the whole thing is open source.
 
 > Test builds may contain bugs. Not recommended for your primary log.
 
