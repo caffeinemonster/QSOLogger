@@ -50,7 +50,7 @@ INSTALL INSTRUCTIONS FURTHER DOWN THE PAGE.
 **First run (new installs only)**
 
 - Set your callsign & Maidenhead grid square in Settings
-- Import your ADIF log via Contact browser -> File -> import ADIF
+- Import your ADIF log via Contact browser -> File -> Import ADIF
 - Switch to World View to see your contacts on the 3D globe
 
 ### Upgrade instructions ...
