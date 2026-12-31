@@ -45,6 +45,10 @@ enough for testing.
 2. Click the download icon at the top of the page (Download raw file) and save the file.
 3. Run the .msi file to install or upgrade.
 
+### Upgrade instructions ...
+
+If you already have a previous version of the application installed, follow the above steps to download the .msi installer, ensure all instances of the application are closed and run the installer to start the upgrade process. 
+
 ### Test / unstable builds
 
 Want to try features between stable releases? Grab the latest test build:
