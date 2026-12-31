@@ -306,7 +306,7 @@ Future iterations: [github.com/caffeinemonster/QSOLogger](https://github.com/caf
 
 ## Coding Notes
 
-This was written with a range of AI tools, with me reviewing, editing, and testing the output throughout. I've been developing software since 1997, and working this way has been genuinely instructive: reading how the models structure code, and pushing them for efficiency and for code that's readable and editable by a human, not just a machine. It's released under the MIT licence and is fully open source. Features I'd long dreamed of but never implemented, held back by time and research constraints. Work that would have taken months or years of planning moved quickly instead. It's an experiment. Let's see where it goes.
+This was written with a range of AI tools, with me reviewing, editing, and testing the output throughout. I've been developing software since 1997, and working this way has been genuinely instructive: reading how the models structure code, and pushing them for efficiency and for code that's readable and editable by a human, not just a machine. It's released under the MIT licence and is fully open source. Features I'd long dreamed of but never implemented, held back by time and research constraints. Work that would have taken months or years of planning. It's an experiment. Let's see where it goes.
 
 ## Credits
 
