@@ -59,7 +59,7 @@ Main changes were to display cards design and altering logic of displayed / pinn
 
 To install the test version, click the above link, download the file using the download icon in the toolbar (Download raw file) save the file somewhere and run the .msi file to install or upgrade.
 
-Main differences between 0.2.17 and 0.2.28:
+Main differences between 0.2.17 and 0.2.29:
 
 The interface has shifted to a unified card system that consolidates contacts, satellite telemetry, and country data into a single, consistent view. Satellite tracking is now significantly more capable: in-range objects display live sky plots, pass times, and Doppler data, with their alert orbits highlighted on the globe and the ability to pin these cards on the World view for the duration of a pass. The World view now supports 20x zoom for local VHF/UHF work and includes a one-click contact entry. Visual updates include symbol-based toolbars, theme-matched icons, and screenshot support that lets you save directly to a folder or copy to the clipboard.
 
