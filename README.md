@@ -47,6 +47,12 @@ INSTALL INSTRUCTIONS FURTHER DOWN THE PAGE.
 2. Click the download icon at the top of the page (Download raw file) and save the file.
 3. Run the .msi file to install or upgrade.
 
+**First run (new installs only)**
+
+- Set your callsign & Maidenhead grid square in Settings
+- Import your ADIF log via Contact browser -> File -> import ADIF
+- Switch to World View to see your contacts on the 3D globe
+
 ### Upgrade instructions ...
 
 If you already have a previous version of the application installed, follow the above steps to download the .msi installer, ensure all instances of the application are closed and run the installer to start the upgrade process. 
