@@ -45,8 +45,6 @@ enough for testing.
 2. Click the download icon at the top of the page (Download raw file) and save the file.
 3. Run the .msi file to install or upgrade.
 
-That's it — your log is stored at `Documents\QsoLogger\log.db` (a single SQLite file you can back up or open with other tools).
-
 ### Test / unstable builds
 
 Want to try features between stable releases? Grab the latest test build:
