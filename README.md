@@ -16,6 +16,8 @@ The build ethos for this project has been:
 Plenty of features are planned for future releases, but it currently feels stable
 enough for testing.
 
+INSTALL INSTRUCTIONS FURTHER DOWN THE PAGE.
+
 ---
 
 ## Screenshots
@@ -45,6 +47,10 @@ enough for testing.
 2. Click the download icon at the top of the page (Download raw file) and save the file.
 3. Run the .msi file to install or upgrade.
 
+### Upgrade instructions ...
+
+If you already have a previous version of the application installed, follow the above steps to download the .msi installer, ensure all instances of the application are closed and run the installer to start the upgrade process. 
+
 ### Test / unstable builds
 
 Want to try features between stable releases? Grab the latest test build:
@@ -55,13 +61,11 @@ Main changes were to display cards design and altering logic of displayed / pinn
 
 To install the test version, click the above link, download the file using the download icon in the toolbar (Download raw file) save the file somewhere and run the .msi file to install or upgrade.
 
-Main differences between 0.2.17 and 0.2.28:
+Main differences between 0.2.17 and 0.2.29:
 
-Since 0.2.17, QSO Logger has grown from telling you a satellite is in range to telling you what to do about it. Telemetry arrived first: a live satellite card with sky plot, pass times and Doppler, on the World view or on the desktop. Hovering an in-range satellite brings that card back, and pinning it holds it for the length of the pass. 0.2.28 then drew the whole thing with one line — contacts, satellites, countries and alerts now share a single card design, with compass plots and contact statistics.
+The interface has shifted to a unified card system that consolidates contacts, satellite telemetry, and country data into a single, consistent view. Satellite tracking is now significantly more capable: in-range objects display live sky plots, pass times, and Doppler data, with their alert orbits highlighted on the globe and the ability to pin these cards on the World view for the duration of a pass. The World view now supports 20x zoom for local VHF/UHF work and includes a one-click contact entry. Visual updates include symbol-based toolbars, theme-matched icons, and screenshot support that lets you save directly to a folder or copy to the clipboard.
 
-Around that, the view got closer to the ground. The World view zooms to 20x for local VHF and UHF work, a one-click Add contact button appeared on both the browser and the World view, and the toolbar traded words for symbols. Screenshots now go to the QsoLogger folder, a file you choose, or straight to the clipboard, and the logo sits beside your callsign.
-
-Underneath it all, QSO Logger is a plain SQLite file you can back up, export to ADIF or CSV, or open with any other tool. The globe carries sun, moon, space weather, country borders and time zones, with signal paths coloured by the reports exchanged at each end. A single decorator themes every window, tab and tooltip, and the whole thing is open source.
+QSO Logger is a lightweight, offline-first contact logging application designed for amateur radio operators who want a focused tool for post-QSO analysis and visualisation rather than heavy rig control or contesting. Built with a "human-first" ethos, it features readable, well-commented code and stores all data in a single, portable SQLite file that can be easily backed up, exported to ADIF/CSV, or inspected with any standard tool. The application is fully open source under the MIT Licence, meaning it is completely free to use with no subscriptions, hidden fees, or internet connection required. While it lacks the complexity of loggers like N1MM or Log4OM, it makes up for this with an interactive 3D World view that plots contacts with colour-coded signal paths, satellite telemetry, and space weather data. It is ideal for casual operators looking for a simple, visually rich way to track contacts, explore global propagation, and monitor satellite passes without the setup overhead of heavier alternatives.
 
 > Test builds may contain bugs. Not recommended for your primary log.
 
@@ -302,20 +306,7 @@ Future iterations: [github.com/caffeinemonster/QSOLogger](https://github.com/caf
 
 ## Coding Notes
 
-Coded with a range of AI tools — that isn't to say I haven't had good oversight
-of the code and final output. I've worked in software development since 1997,
-and I've been reading, editing, adding to and amending the code. It's really
-been an enlightening journey.
-
-I chose these tools because I'd heard others talk about how good they are for
-creating code. Well, to say it's pretty good would be an understatement. It's
-actually been a pleasure reading the generated code and examining how the
-models produce it when prompted for openness and efficiency.
-
-Anyway, enough from me on this — it's an experiment, let's see where it goes.
-One final note: it's done the work that would have literally taken me months or
-years of planning, instead executed at blistering speed. Features I'd only
-dream of implementing, taken in its stride.
+This was written with a range of AI tools, with me reviewing, editing, and testing the output throughout. I've been developing software since 1997, and working this way has been genuinely instructive: reading how the models structure code, and pushing them for efficiency and for code that's readable and editable by a human, not just a machine. It's released under the MIT licence and is fully open source. Features I'd long dreamed of but never implemented, held back by time and research constraints. Work that would have taken months or years of planning. It's an experiment. Let's see where it goes.
 
 ## Credits
 
