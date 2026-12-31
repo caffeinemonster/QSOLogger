@@ -51,9 +51,9 @@ INSTALL INSTRUCTIONS FURTHER DOWN THE PAGE.
 
 - Set your callsign & Maidenhead grid square in Settings
 - Import your ADIF log via Contact browser -> File -> Import ADIF
-- No import? Start a new log book, log contacts in the contact browser
+- No import? Start a new log book, log contacts in the QSO browser
 - Switch to World View to see your contacts on the 3D globe
-- Export you ADIF file for upload to QRZ via Contact browser -> File -> Export ADIF
+- Export you ADIF file for upload to QRZ via QSO browser -> File -> Export ADIF
 - Upload to QRZ via Logbook -> Settings -> Upload an ADI file ...
 
 ### Upgrade instructions ...
