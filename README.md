@@ -16,6 +16,8 @@ The build ethos for this project has been:
 Plenty of features are planned for future releases, but it currently feels stable
 enough for testing.
 
+INSTALL INSTRUCTIONS FURTHER DOWN THE PAGE.
+
 ---
 
 ## Screenshots
