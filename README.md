@@ -306,20 +306,7 @@ Future iterations: [github.com/caffeinemonster/QSOLogger](https://github.com/caf
 
 ## Coding Notes
 
-Coded with a range of AI tools — that isn't to say I haven't had good oversight
-of the code and final output. I've worked in software development since 1997,
-and I've been reading, editing, adding to and amending the code. It's really
-been an enlightening journey.
-
-I chose these tools because I'd heard others talk about how good they are for
-creating code. Well, to say it's pretty good would be an understatement. It's
-actually been a pleasure reading the generated code and examining how the
-models produce it when prompted for openness and efficiency.
-
-Anyway, enough from me on this — it's an experiment, let's see where it goes.
-One final note: it's done the work that would have literally taken me months or
-years of planning, instead executed at blistering speed. Features I'd only
-dream of implementing, taken in its stride.
+This was written with a range of AI tools, with me reviewing, editing, and testing the output throughout. I've been developing software since 1997, and working this way has been genuinely instructive: reading how the models structure code, and pushing them for efficiency and for code that's readable and editable by a human, not just a machine. It's released under the MIT licence and is fully open source. It shipped features I'd long dreamed of but never implemented, held back by time and research constraints. Work that would have taken months or years of planning moved quickly instead. It's an experiment. Let's see where this goes.
 
 ## Credits
 
