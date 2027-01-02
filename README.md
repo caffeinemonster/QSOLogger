@@ -50,7 +50,7 @@ INSTALL INSTRUCTIONS FURTHER DOWN THE PAGE.
 **First run (new installs only)**
 
 - Set your callsign & Maidenhead grid square in Settings
-- Import your ADIF log via Contact browser -> File -> Import ADIF
+- Import your ADIF log via QSO browser -> File -> Import ADIF
 - No import? Start a new log book, log contacts in the QSO browser
 - Switch to World View to see your contacts on the 3D globe
 - Export you ADIF file for upload to QRZ via QSO browser -> File -> Export ADIF
