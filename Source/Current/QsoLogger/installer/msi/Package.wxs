@@ -1,0 +1,26 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <!-- Keep UpgradeCode the same for ever: it lets a new version replace the old one. -->
+  <Package Name="QSO Logger" Manufacturer="caffeinemonster" Version="$(var.Version)"
+           UpgradeCode="3F0B7E52-9A4D-4C0B-8E1F-6D2A5B9C7E14" Scope="perUser">
+    <MajorUpgrade DowngradeErrorMessage="A newer version of QSO Logger is already installed." />
+    <MediaTemplate EmbedCab="yes" />
+    <Icon Id="app.ico" SourceFile="..\..\assets\app.ico" />
+    <Property Id="ARPPRODUCTICON" Value="app.ico" />
+
+    <StandardDirectory Id="LocalAppDataFolder">
+      <Directory Name="Programs">
+        <Directory Id="INSTALLFOLDER" Name="QsoLogger" />
+      </Directory>
+    </StandardDirectory>
+    <StandardDirectory Id="ProgramMenuFolder" />
+
+    <!-- The log in Documents\QsoLogger is not part of the package, so it is never removed. -->
+    <Feature Id="Main">
+      <Files Include="..\..\publish\**" Directory="INSTALLFOLDER" />
+      <Component Directory="ProgramMenuFolder" Guid="B8D41C6A-2E73-4F95-A0C8-51E9D7B3F246">
+        <Shortcut Name="QSO Logger" Target="[INSTALLFOLDER]QsoLogger.App.exe" Icon="app.ico" />
+        <RegistryValue Root="HKCU" Key="Software\QsoLogger" Name="Installed" Value="1" Type="integer" KeyPath="yes" />
+      </Component>
+    </Feature>
+  </Package>
+</Wix>

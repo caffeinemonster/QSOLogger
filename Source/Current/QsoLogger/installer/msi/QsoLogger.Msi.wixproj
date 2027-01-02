@@ -1,0 +1,11 @@
+<!-- Builds the .msi with WiX 5, fetched automatically by NuGet. Not part of the solution,
+     so normal Visual Studio builds are unaffected. Run installer\build-installer.cmd. -->
+<Project Sdk="WixToolset.Sdk/5.0.2">
+  <PropertyGroup>
+    <OutputName>QsoLogger-0.2.32-x64</OutputName>
+    <Platform>x64</Platform>
+    <DefineConstants>Version=0.2.32</DefineConstants>
+    <!-- Standard validation rejects per-user installs that need no administrator rights. -->
+    <SuppressValidation>true</SuppressValidation>
+  </PropertyGroup>
+</Project>

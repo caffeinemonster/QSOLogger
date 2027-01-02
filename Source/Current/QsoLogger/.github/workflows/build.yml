@@ -1,0 +1,26 @@
+name: Build installer
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Publish (testers need no .NET install)
+        run: dotnet publish QsoLogger.App -c Release -r win-x64 --self-contained -o publish
+      - name: Install Inno Setup
+        run: choco install innosetup -y --no-progress
+      - name: Build installer
+        run: '& "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" installer\QsoLogger.iss'
+      - uses: actions/upload-artifact@v7
+        with:
+          name: QsoLogger-Setup
+          path: installer/Output/*.exe
+      - name: Build MSI
+        run: dotnet build installer\msi\QsoLogger.Msi.wixproj -c Release -o installer\Output
+      - uses: actions/upload-artifact@v7
+        with:
+          name: QsoLogger-MSI
+          path: installer/Output/*.msi

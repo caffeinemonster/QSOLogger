@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net7.0-windows</TargetFramework>
+    <ApplicationIcon>..\assets\app.ico</ApplicationIcon>
+    <Version>0.2.32</Version>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\ABOUT.md" LogicalName="ABOUT.md" />
+    <EmbeddedResource Include="..\assets\land.png" LogicalName="land.png" />
+    <EmbeddedResource Include="..\assets\height.png" LogicalName="height.png" />
+    <EmbeddedResource Include="..\assets\flags.png" LogicalName="flags.png" />
+    <EmbeddedResource Include="..\assets\countries.txt" LogicalName="countries.txt" />
+    <EmbeddedResource Include="..\assets\cities.txt" LogicalName="cities.txt" />
+    <EmbeddedResource Include="..\assets\map.json" LogicalName="map.json" />
+    <ProjectReference Include="..\QsoLogger.Core\QsoLogger.Core.csproj" />
+  </ItemGroup>
+</Project>
