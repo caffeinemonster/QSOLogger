@@ -66,7 +66,7 @@ Want to try features between stable releases? Grab the latest test build:
 
 Main changes were to display cards design and altering logic of displayed / pinned cards.
 
-[QsoLogger-0.2.31-x64.msi (Test build)](Installer/Test/QsoLogger-0.2.31-x64.msi)
+[QsoLogger-0.2.32-x64.msi (Test build)](Installer/Test/QsoLogger-0.2.32-x64.msi)
 
 To install the test version, click the above link, download the file using the download icon in the toolbar (Download raw file) save the file somewhere and run the .msi file to install or upgrade.
 
